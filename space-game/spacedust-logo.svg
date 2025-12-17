@@ -1,0 +1,40 @@
+<svg width="320" height="80" viewBox="0 0 320 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="80%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#222" stop-opacity="0.7"/>
+    </radialGradient>
+    <linearGradient id="text" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00eaff"/>
+      <stop offset="100%" stop-color="#a0f"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="320" height="80" fill="url(#bg)"/>
+  <!-- Stars -->
+  <circle cx="30" cy="20" r="1.5" fill="#fff"/>
+  <circle cx="60" cy="60" r="1" fill="#fff"/>
+  <circle cx="110" cy="15" r="1.2" fill="#fff"/>
+  <circle cx="200" cy="30" r="1.7" fill="#fff"/>
+  <circle cx="250" cy="65" r="1.1" fill="#fff"/>
+  <circle cx="290" cy="18" r="1.3" fill="#fff"/>
+  <!-- Planet -->
+  <ellipse cx="270" cy="50" rx="14" ry="7" fill="#00eaff" fill-opacity="0.5"/>
+  <ellipse cx="270" cy="50" rx="10" ry="5" fill="#a0f" fill-opacity="0.7"/>
+  <!-- Shooting star -->
+  <rect x="80" y="40" width="30" height="2" rx="1" fill="#fff" fill-opacity="0.7" transform="rotate(-15 80 40)"/>
+  <!-- Main Text -->
+  <text x="50%" y="54%" text-anchor="middle" font-family="Orbitron,Arial,sans-serif" font-size="38" font-weight="bold" fill="url(#text)" filter="url(#glow)">
+    SpaceDust
+  </text>
+  <!-- Subtext -->
+  <text x="50%" y="78%" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#fff" opacity="0.7">
+    Cosmic Arcade Battle
+  </text>
+</svg>

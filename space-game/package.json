@@ -1,0 +1,12 @@
+{
+  "name": "spacedust-game",
+  "version": "1.0.0",
+  "description": "SpaceDust browser game container",
+  "main": "index.html",
+  "scripts": {},
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": ["game", "space", "browser", "arcade"],
+  "author": "",
+  "license": "MIT"
+}

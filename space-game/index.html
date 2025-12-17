@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpaceDust</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div style="text-align:center;margin-top:32px;margin-bottom:8px;">
+    <img src="spacedust-logo.svg" alt="SpaceDust Logo" style="max-width:340px;width:90%;height:auto;"/>
+  </div>
+  <canvas id="gameCanvas" width="800" height="600"></canvas>
+  <div id="instructions" style="max-width:700px;margin:32px auto 0 auto;color:#fff;font-family:Arial,sans-serif;text-align:center;line-height:1.6;">
+    <strong style="font-size:1.2em;color:#ffd700;">How to Play SpaceDust</strong>
+    <ul style="text-align:left;display:inline-block;margin:16px auto 0 auto;padding-left:20px;color:#eee;font-size:1.08em;box-shadow:0 0 8px #0006;border-radius:8px;background:#222a;padding:18px 28px;">
+      <li><b>Move:</b> Arrow keys (Left/Right to rotate, Up to thrust)</li>
+      <li><b>Shoot:</b> Spacebar</li>
+      <li><b>Bounce:</b> Ships bounce off walls, asteroids, debris, and each other</li>
+      <li><b>Obstacles:</b> Asteroids and debris fields block shots and movement</li>
+      <li><b>Enemy:</b> Avoid enemy fire and destroy the enemy ship for points</li>
+      <li><b>Score:</b> +1 point for each enemy destroyed</li>
+      <li><b>Timer:</b> Survive and score as much as you can before time runs out</li>
+      <li><b>Game Over:</b> If you are shot, you explode! If time runs out, the game ends</li>
+      <li><b>Restart:</b> Press <b>R</b> to play again</li>
+    </ul>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
